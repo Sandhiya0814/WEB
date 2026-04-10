@@ -1,0 +1,28 @@
+# CDSS COPD WEB APPLICATION
+## How to Run
+
+### Step 1: Open this folder in VS Code
+   File > Open Folder > Select CDSS-COPD-WEB
+
+### Step 2: Start Backend (Terminal 1)
+   cd backend
+   pip install -r requirements.txt
+   python manage.py runserver 8000
+
+### Step 3: Start Frontend (Terminal 2)
+   cd frontend
+   npm install
+   npm run dev
+
+### Step 4: Open Browser
+   http://localhost:5173
+
+### Login Credentials
+   Admin:  username=simats   password=welcome
+   Staff:  email=dora84218@gmail.com  (login via Staff tab)
+   Doctor: email=bunnytummy1314@gmail.com (login via Doctor tab)
+
+### Database: MySQL (sandhiya)
+   Host: localhost:3306
+   User: root
+   Password: 14082003
